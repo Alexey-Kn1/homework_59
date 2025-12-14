@@ -1,0 +1,5 @@
+rootProject.name = 'homework_59'
+include 'users_microservice'
+include 'orders_microservice'
+include 'bff_microservice'
+include 'models'
