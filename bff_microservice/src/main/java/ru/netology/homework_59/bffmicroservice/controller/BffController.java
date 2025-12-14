@@ -18,17 +18,17 @@ public class BffController {
         this.service = service;
     }
 
-    @GetMapping("/users/{id}")
+    @GetMapping("/site-bff/users/{id}")
     public ResponseEntity<User> getUserById(@PathVariable long id) throws Exception {
         return service.getUserById(id);
     }
 
-    @GetMapping("/orders/{id}")
+    @GetMapping("/site-bff/orders/{id}")
     public ResponseEntity<OrderWithUser> getOrder(@PathVariable long id) throws Exception {
         return service.getOrder(id);
     }
 
-    @GetMapping("/orders")
+    @GetMapping("/site-bff/orders")
     public ResponseEntity<List<OrderWithUser>> getOrders(@RequestBody(required = false) List<Long> ids) throws Exception {
         return service.getOrders(ids);
     }
